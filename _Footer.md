@@ -1,0 +1,1 @@
+This wiki was made by Ruby Rose and aims to just be a free open-source calculator. The software is written in Python.
